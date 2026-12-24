@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/App_Data/*.db
+**/App_Data/objects/
+**/.env
+**/.env.local
+.vs/
+.idea/
+.DS_Store
+*.user
+*.suo
